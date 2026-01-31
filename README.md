@@ -1,2 +1,25 @@
 # week3-contact-manager
-week 3 python Contact Management Project
+## Project Type
+Week 3 – Python Contact Manager (Single Project)
+This project demonstrates:
+- File handling
+- JSON data storage
+- Functions
+- Basic testing
+- # Contact Manager (Week 3)
+
+This is a simple Contact Manager built using Python.
+
+## Features
+- Add contacts
+- View contacts
+- Search contacts
+- Delete contacts
+- Data stored in JSON file
+
+## How to Run
+1. Install Python
+2. Run `contacts_manager.py`
+
+## Author
+SINGANAPALLI SYAMALA
